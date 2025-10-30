@@ -1,0 +1,1630 @@
+{
+  "header": {
+    "home": "Home",
+    "home1": "Home 1",
+    "home2": "Home 2",
+    "aboutUs": "About Us",
+    "services": "Services",
+    "allServices": "All services",
+    "productDesign": "Product Design",
+    "uxAudit": "UX/UI Audit",
+    "conversionRateOpt": "Conversion Rate Opt.",
+    "performance": "Performance",
+    "accessibility": "Accessibility",
+    "integrations": "Integrations",
+    "blog": "Blog",
+    "contactUs": "Contact Us",
+    "profile": "Account",
+    "logout": "Logout",
+    "language": "Language",
+    "adminDashboard": "Admin Dashboard"
+  },
+  "footer": {
+    "logoAlt": "EcomPages logo",
+    "about": "We build attractive, high-converting product landing pages and product detail experiences tailored for ecommerce brands. Fast, accessible and designed to sell.",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "contactUs": "Contact Us",
+    "copyright": "© {{year}} EcomPages. All rights reserved.",
+    "quickLinksList": {
+      "home1": "Home1",
+      "home2": "Home2",
+      "aboutUs": "About Us",
+      "services": "Services",
+      "blog": "Blog",
+      "contactUs": "Contact"
+    },
+    "servicesList": {
+      "productPageDesign": "Product Page Design",
+      "uxAudit": "UX/UI Audit",
+      "cro": "Conversion Rate Optimization",
+      "performance": "Performance Tuning",
+      "accessibility": "Accessibility Audit",
+      "integrations": "Platform Integration"
+    },
+    "contact": {
+      "addressLine1": "123 Ecom Street",
+      "addressLine2": "Commerce City, EC 12345",
+      "email": "hello@ecompages.io",
+      "phone": "+1 (234) 567-890"
+    }
+  },
+
+  "home1": {
+    "meta": {
+      "title": "Home — E-commerce Product Landing Pages",
+      "description": "E-commerce product landing page templates and components."
+    },
+    "hero": {
+      "badge": "E-commerce templates",
+      "title": "Product landing pages that convert — fast",
+      "desc": "Ship ready-made product pages designed for conversions: galleries, variants, reviews and fast checkout flows — all optimized for performance and SEO.",
+      "bullets": [
+        "Fast LCP",
+        "Accessible by default",
+        "SEO-friendly markup",
+        "Cart & variant-ready"
+      ],
+      "browseTemplates": "Browse templates",
+      "contactSales": "Contact sales"
+    },
+    "productCard": {
+      "featured": "Featured",
+      "productName": "Smartwidget X",
+      "price": "$249",
+      "variants": "Variants: 3",
+      "shipsWorldwide": "Ships worldwide"
+    },
+    "features": {
+      "header": "Core Features",
+      "subtitle": "Everything you need to present products beautifully and sell more.",
+      "list": [
+        {
+          "title": "Product-first UI",
+          "desc": "Focused layouts that highlight product features and variants."
+        },
+        {
+          "title": "Ratings & Reviews",
+          "desc": "Built-in sections to show social proof and user feedback."
+        },
+        {
+          "title": "Performance",
+          "desc": "Optimized images & code for fast LCP and conversion."
+        },
+        {
+          "title": "Promotions",
+          "desc": "Ready areas for discounts, bundles and countdowns."
+        },
+        {
+          "title": "Personalization",
+          "desc": "Custom variants, badges and dynamic content."
+        },
+        {
+          "title": "International & Multi-currency",
+          "desc": "Built-in multi-currency and shipping support for global stores."
+        }
+      ]
+    },
+    "benefits": {
+      "header": "Why choose these pages?",
+      "subtitle": "Built for stores: performance, conversions and easy customization.",
+      "list": [
+        {
+          "title": "Performance first",
+          "desc": "Optimized images, code-splitting and fast LCP to keep customers engaged."
+        },
+        {
+          "title": "Personalized & flexible",
+          "desc": "Component-driven blocks and variant-ready layouts you can tailor to any product."
+        },
+        {
+          "title": "Proven conversion patterns",
+          "desc": "Sections and flows that increase add-to-cart and checkout completion rates."
+        }
+      ]
+    },
+    "showcase": {
+      "header": "Product Showcase",
+      "subtitle": "Highlighted product experiences that match your store's brand.",
+      "featured": {
+        "desc": "Immersive sound, comfortable fit, and long battery life — perfect for product pages and demos.",
+        "label": "Featured",
+        "name": "Aurora Headset Pro",
+        "price": "$179",
+        "features": [
+          "Active noise cancellation",
+          "30hr battery",
+          "Quick-pairing"
+        ]
+      },
+      "mini1": {
+        "name": "MiniCam 2",
+        "desc": "Compact action camera for lifestyle shoots.",
+        "price": "$89"
+      },
+      "mini2": {
+        "name": "ChargePad",
+        "desc": "Wireless charging pad with fast charge support.",
+        "price": "$39"
+      }
+    },
+    "testimonials": {
+      "header": "What customers say",
+      "items": [
+        {
+          "name": "Aisha Khan",
+          "role": "Head of Ops, RetailX",
+          "quote": "These templates shortened our time-to-market and increased conversions by double digits.",
+          "rating": 5
+        },
+        {
+          "name": "Liam Smith",
+          "role": "Founder, GadgetCo",
+          "quote": "Ready-made pages and smart defaults saved us weeks of design and testing.",
+          "rating": 5
+        },
+        {
+          "name": "Maya Patel",
+          "role": "CEO, ShopFine",
+          "quote": "Clean, fast, and easy to customize — our product pages finally match our brand.",
+          "rating": 4
+        }
+      ]
+    },
+    "cta": {
+      "header": "Ready to ship better product pages?",
+      "desc": "Start with a template and customize to your brand. Fast setup, built for conversions.",
+      "getStarted": "Get Started",
+      "contactSales": "Contact Sales",
+      "seeAllFeatures": "See all features",
+      "learnMore": "Learn more →"
+    }
+  },
+  "home2": {
+    "hero": {
+      "featuredProduct": "Nimbus Speaker",
+      "title": "Build product pages that sell — faster",
+      "desc": "Launch high-converting product pages with curated components, fast images, and best-practice layouts. Plug them into your store and iterate quickly.",
+      "exploreTemplates": "Explore templates",
+      "contactSales": "Contact sales",
+      "badges": ["Performance-first", "SEO & accessibility", "Mobile-optimized"]
+    },
+    "highlights": [
+      {
+        "title": "Conversion-ready UI",
+        "desc": "Pre-built product blocks and CTAs tuned for higher add-to-cart rates."
+      },
+      {
+        "title": "Variant-first product cards",
+        "desc": "Flexible variant and bundle layouts for modern storefronts."
+      },
+      {
+        "title": "International-ready",
+        "desc": "Multi-currency and locale-friendly components out of the box."
+      }
+    ],
+    "highlightsHeader": "What this theme gives you",
+    "highlightsSubtitle": "Handcrafted components built for product storytelling and conversions.",
+    "steps": [
+      {
+        "id": 1,
+        "title": "Pick a template",
+        "desc": "Choose a layout that matches your product and brand."
+      },
+      {
+        "id": 2,
+        "title": "Customize",
+        "desc": "Swap images, update text, and connect variants in minutes."
+      },
+      {
+        "id": 3,
+        "title": "Launch & iterate",
+        "desc": "Monitor metrics and A/B test sections to improve conversions."
+      }
+    ],
+    "gallery": [
+      {
+        "id": 1,
+        "title": "Nimbus Speaker",
+        "price": 129,
+        "desc": "High-fidelity wireless speaker with deep bass."
+      },
+      {
+        "id": 2,
+        "title": "Aurora Headphones",
+        "price": 149,
+        "desc": "Noise-cancelling headphones with 30hr battery life."
+      },
+      {
+        "id": 3,
+        "title": "Lumen Lamp",
+        "price": 89,
+        "desc": "Adjustable desk lamp with warm and cool light settings."
+      },
+      {
+        "id": 4,
+        "title": "Breeze Fan",
+        "price": 99,
+        "desc": "Quiet, energy-efficient fan with multiple speed settings."
+      }
+    ],
+    "components": [
+      {
+        "id": "hero",
+        "title": "Product hero",
+        "desc": "Large hero with images, price, and prominent CTA to convert visitors."
+      },
+      {
+        "id": "variants",
+        "title": "Variant selector",
+        "desc": "Size, color and bundle pickers that map cleanly to your store's SKUs."
+      },
+      {
+        "id": "reviews",
+        "title": "Reviews & ratings",
+        "desc": "Customer feedback, star ratings and verified purchaser badges."
+      },
+      {
+        "id": "upsell",
+        "title": "Cross-sell modules",
+        "desc": "Related products, bundles and post-purchase recommendations."
+      },
+      {
+        "id": "intl",
+        "title": "International-ready",
+        "desc": "Locale & currency-aware blocks plus RTL support."
+      },
+      {
+        "id": "checkout",
+        "title": "Optimized checkout",
+        "desc": "Fast, accessible checkout flows with minimal friction."
+      }
+    ],
+    "stepsHeader": "How it works",
+    "stepsSubtitle": "Three steps to launch a product page",
+    "galleryHeader": "Product gallery",
+    "gallerySubtitle": "Showcase product variants, angles and context shots.",
+    "componentsHeader": "Components included",
+    "componentsSubtitle": "Ready-made blocks you can mix-and-match to build product pages quickly.",
+    "finalCta": {
+      "title": "Ready to ship beautiful product pages?",
+      "desc": "Start with a template, customize, and convert more visitors into customers.",
+      "getTemplates": "Get templates",
+      "talkToSales": "Talk to sales"
+    }
+  },
+  "about": {
+    "meta": {
+      "title": "About — E-commerce Product Pages",
+      "description": "About the E-commerce Product Pages theme."
+    },
+    "hero": {
+      "title": "Built for stores that want beautiful product pages — fast",
+      "desc": "We design components and templates focused on conversion, performance and localization so your product pages convert more visitors into customers.",
+      "ctaTemplates": "See templates",
+      "ctaContact": "Contact sales"
+    },
+    "mission": {
+      "label": "Our mission",
+      "title": "Design for conversion, ship faster",
+      "desc": "We build composable, accessible and high-performance blocks that make product pages simple to assemble and fast to iterate.",
+      "trusted": "Trusted by",
+      "trustedCount": "1000+ stores"
+    },
+    "values": {
+      "header": "Our values",
+      "desc": "Principles that guide design and engineering decisions — focused on clarity, speed and international compatibility.",
+      "performance": {
+        "title": "Performance",
+        "desc": "Fast images and small bundles for snappy UX."
+      },
+      "global": {
+        "title": "Global-first",
+        "desc": "Locale and currency-aware components; RTL-friendly by design."
+      },
+      "composable": {
+        "title": "Composable",
+        "desc": "Blocks designed to mix-and-match for fast iteration."
+      },
+      "trust": {
+        "title": "Trust",
+        "desc": "Accessible markup and clear interactions for all users."
+      }
+    },
+    "componentsHeader": "Components you get",
+    "componentsSubtitle": "A library of product-focused blocks ready to assemble.",
+    "components": {
+      "itemDesc": "Ready-made block to speed development.",
+      "hero": { "title": "Product hero" },
+      "variants": { "title": "Variant selector" },
+      "reviews": { "title": "Reviews & ratings" },
+      "upsell": { "title": "Cross-sell" },
+      "intl": { "title": "International-ready" },
+      "checkout": { "title": "Optimized checkout" }
+    },
+    "roadmap": {
+      "header": "Roadmap & milestones",
+      "items": [
+        {
+          "title": "v1 — Core components",
+          "desc": "Initial release: hero, gallery, variants, and checkout flows."
+        },
+        {
+          "title": "v1.5 — International & performance",
+          "desc": "Add multi-currency helpers, RTL tweaks, and improved image loading."
+        },
+        {
+          "title": "v2 — Integrations",
+          "desc": "Expanded connectors and pre-built bundles for storefront platforms."
+        }
+      ]
+    },
+    "caseStudies": {
+      "header": "Case studies",
+      "subtitle": "Real results from stores using these components and templates.",
+      "apt-build": {
+        "title": "Apt Build — DTC",
+        "subtitle": "+34% add-to-cart in first month after redesign.",
+        "details": "How they did it: focused hero, clear variant visuals and optimized CTAs."
+      },
+      "lumina": {
+        "title": "Lumina — Hardware",
+        "subtitle": "Reduced returns by 18% with clearer variant previews.",
+        "details": "How they did it: variant-first product cards and consistent review placement."
+      },
+      "bakerkit": {
+        "title": "BakerKit — Marketplace",
+        "subtitle": "Faster page loads, 2x conversions on holiday deals.",
+        "details": "How they did it: optimized images + A/B tested CTAs for peak traffic."
+      }
+    },
+    "stats": {
+      "header": "Impact & stats",
+      "subtitle": "Numbers that show our scale and quality.",
+      "1": { "label": "Templates" },
+      "2": { "label": "Uptime" },
+      "3": { "label": "Products powered" },
+      "4": { "label": "Avg rating" }
+    },
+    "testimonials": {
+      "header": "What customers say",
+      "jordan": {
+        "quote": "This theme cut our time-to-launch in half and improved add-to-cart rates — the components are smartly designed.",
+        "author": "Jordan M.",
+        "role": "Head of Growth"
+      }
+    },
+    "cta": {
+      "header": "Ready to try it?",
+      "desc": "Start with a template and iterate quickly — our components make it easy.",
+      "getTemplates": "Get templates",
+      "talkToSales": "Talk to sales"
+    }
+  },
+  "services": {
+    "meta": {
+      "title": "Services — E-commerce Product Pages",
+      "description": "Services and offerings for building high-converting product pages."
+    },
+    "hero": {
+      "title": "Services to build faster, convert better",
+      "desc": "We provide templates, components and optimisation work focused on product pages — hero design, variants, checkout flows and internationalisation.",
+      "cta": "Get started"
+    },
+    "listHeader": "Our services",
+    "listSubtitle": "Click any service to read more (these match the header 'Services' dropdown).",
+    "learnMore": "Learn more →",
+    "items": {
+      "product-design": {
+        "title": "Product Page Design",
+        "desc": "Design high-converting product page layouts, hero patterns and variant-first templates."
+      },
+      "ux-audit": {
+        "title": "UX/UI Audit",
+        "desc": "Expert UX reviews, accessibility checks and actionable recommendations."
+      },
+      "cro": {
+        "title": "Conversion Rate Opt.",
+        "desc": "A/B testing, microcopy and layout work focused on lift and clearer flows."
+      },
+      "performance": {
+        "title": "Performance",
+        "desc": "Image optimisation, lazy-loading and bundle trimming for snappy pages."
+      },
+      "accessibility": {
+        "title": "Accessibility",
+        "desc": "Semantic, keyboard-friendly controls and ARIA improvements for all users."
+      },
+      "integrations": {
+        "title": "Integrations",
+        "desc": "Platform integrations and storefront wiring for headless or hosted setups."
+      }
+    },
+    "spotlight": {
+      "label": "Service spotlight",
+      "title": "Product pages & variants",
+      "desc": "Design patterns and engineering work to ship product pages that actually convert visitors into buyers.",
+      "trustedBy": "Trusted by",
+      "trustedCount": "1000+ stores"
+    },
+    "how": {
+      "header": "How we work",
+      "subtitle": "Simple, predictable engagement model.",
+      "steps": [
+        {
+          "title": "Audit & Plan",
+          "text": "We audit your current pages and propose a focused plan to improve conversions."
+        },
+        {
+          "title": "Build & Integrate",
+          "text": "We deliver production-ready components and help integrate them with your store backend."
+        },
+        {
+          "title": "Optimize",
+          "text": "We measure impact and iterate — A/B tests, bundle trimming and image optimisation."
+        }
+      ]
+    },
+    "features": {
+      "header": "Why our services",
+      "subtitle": "Practical outcomes focused on speed, conversion and international readiness.",
+      "trusted": "Trusted pattern",
+      "learn": "Learn",
+      "0": {
+        "title": "Ready-made blocks",
+        "text": "Composable blocks for hero, gallery, variants and upsell sections so you can assemble pages fast."
+      },
+      "1": {
+        "title": "Accessible markup",
+        "text": "Semantic HTML and keyboard-friendly controls — built for everyone."
+      },
+      "2": {
+        "title": "Integrations",
+        "text": "Easily plug components into popular storefronts and headless stacks."
+      }
+    },
+    "team": {
+      "header": "Meet the team",
+      "subtitle": "The people who design, build and optimise product experiences.",
+      "olivia": {
+        "name": "Olivia Hart",
+        "role": "Lead Product Designer",
+        "bio": "Designs hero-first layouts and visual systems focused on clarity and conversion."
+      },
+      "matt": {
+        "name": "Matt Chen",
+        "role": "Frontend Engineer",
+        "bio": "Builds accessible, high-performance product pages and component libraries."
+      },
+      "nina": {
+        "name": "Nina Rodriguez",
+        "role": "Conversion Strategist",
+        "bio": "Runs experiments and optimisations that move key metrics like AOV and add-to-cart."
+      },
+      "liam": {
+        "name": "Liam O'Connor",
+        "role": "Project Manager",
+        "bio": "Keeps projects on track and coordinates launches across teams and stores."
+      }
+    },
+    "cta": {
+      "header": "Ready to improve product performance?",
+      "desc": "Book a call or start with a template and let us help you iterate faster.",
+      "contact": "Talk to us",
+      "templates": "Try templates"
+    }
+  },
+  "blog": {
+    "meta": {
+      "title": "Blog — E-commerce Product Pages",
+      "description": "Articles and guides about product pages, variants, performance and conversion."
+    },
+    "hero": {
+      "title": "Insights on product pages, performance and conversion",
+      "desc": "Our collection of posts, experiments and practical guides for building high-converting product experiences.",
+      "cta": {
+        "allPosts": "All posts",
+        "services": "Our services"
+      }
+    },
+    "section": {
+      "latest": {
+        "title": "Latest posts",
+        "desc": "Short, practical posts and case studies related to product pages."
+      }
+    },
+    "posts": [
+      {
+        "title": "Hero redesign that lifted conversions",
+        "excerpt": "How a focused hero redesign and clearer CTA flow increased add-to-cart by 32%.",
+        "date": "2025-10-01",
+        "author": "Olivia Hart",
+        "cover": ""
+      },
+      {
+        "title": "Variant-first UI patterns for fewer returns",
+        "excerpt": "Lessons from introducing variant-first layouts and clearer SKU mapping.",
+        "date": "2025-08-12",
+        "author": "Matt Rivera",
+        "cover": ""
+      },
+      {
+        "title": "Performance tuning for product pages",
+        "excerpt": "Optimisations that lowered LCP and sped up checkout flows.",
+        "date": "2025-06-30",
+        "author": "Liam Chen",
+        "cover": ""
+      }
+    ],
+    "card": {
+      "articleLabel": "Article",
+      "coverPlaceholder": "Cover",
+      "readArticle": "Read article",
+      "readArticleAria": "Read {{title}}",
+      "readTime": "{{minutes}} min read",
+      "share": "Share",
+      "shareText": "Check this out"
+    },
+    "authors": {
+      "title": "Authors",
+      "desc": "Meet the small team behind these posts. Connect with them or read more.",
+      "people": [
+        {
+          "name": "Olivia Hart",
+          "role": "Product Designer",
+          "bio": "Designs focused on clarity and conversion. Loves microcopy and A/B testing.",
+          "avatar": "OH",
+          "twitter": "https://twitter.com/oliviahart",
+          "linkedin": "https://www.linkedin.com/in/oliviahart"
+        },
+        {
+          "name": "Matt Rivera",
+          "role": "Frontend Engineer",
+          "bio": "Builds performant, accessible UIs and component systems.",
+          "avatar": "MR",
+          "twitter": "https://twitter.com/mattrivera",
+          "linkedin": "https://www.linkedin.com/in/mattrivera"
+        },
+        {
+          "name": "Liam Chen",
+          "role": "Performance Engineer",
+          "bio": "Optimises loading, metrics and real-user performance.",
+          "avatar": "LC",
+          "twitter": "https://twitter.com/liamchen",
+          "linkedin": "https://www.linkedin.com/in/liamchen"
+        }
+      ]
+    },
+    "testimonials": {
+      "title": "What people say",
+      "desc": "Short testimonials from teams who used our patterns and guides.",
+      "items": [
+        {
+          "quote": "The UI Kit saved us weeks — the components are well thought out and easy to adapt.",
+          "name": "Asha Patel",
+          "role": "Head of Product, NovaShop",
+          "initials": "AP"
+        },
+        {
+          "quote": "Following the performance guide helped us reduce LCP by 0.9s on average.",
+          "name": "Carlos Mendes",
+          "role": "Frontend Lead, Cartly",
+          "initials": "CM"
+        },
+        {
+          "quote": "The analytics checklist made our event tracking consistent across the product.",
+          "name": "Fatima Noor",
+          "role": "Growth Analyst, Marketly",
+          "initials": "FN"
+        }
+      ]
+    },
+    "faq": {
+      "title": "Frequently asked",
+      "desc": "Answers to common questions about our templates, guides and best practices.",
+      "items": [
+        {
+          "q": "How do I use the UI Kit?",
+          "a": "Download the UI Kit, install the token package, and import the sample components into your app. Start by copying the hero and header patterns."
+        },
+        {
+          "q": "Are the performance tips applicable to server-side rendered pages?",
+          "a": "Yes — many tips are generic. Prioritise image optimization, critical CSS and reducing blocking scripts. Server-side rendering benefits from edge caching and CDN rules."
+        },
+        {
+          "q": "Can I adapt the templates to other design systems?",
+          "a": "Absolutely — the templates are intentionally minimal and token-driven so you can map them to your design system variables."
+        },
+        {
+          "q": "Do you offer professional help?",
+          "a": "Yes — check the Services page to see our engagement models or contact us via the contact form."
+        }
+      ]
+    },
+    "newsletter": {
+      "title": "Get product page tips",
+      "desc": "Subscribe for short, tactical posts about design, performance and conversion.",
+      "form": {
+        "placeholder": "you@company.com",
+        "subscribe": "Subscribe"
+      }
+    }
+  },
+  "contact": {
+    "meta": {
+      "title": "Contact — E-commerce Product Pages",
+      "description": "Contact our team for audits, consulting and design work focused on product pages."
+    },
+    "hero": {
+      "title": "Let's build better product pages together",
+      "desc": "Tell us about your challenge — audits, design systems or performance work. We'll reply within 1 business day.",
+      "ctaContact": "Contact us",
+      "ctaServices": "Explore services"
+    },
+    "quick": {
+      "title": "Quick details",
+      "desc": "Share a few top-level details and we'll reply with a short plan and next steps."
+    },
+    "form": {
+      "srSent": "Thanks — we received your message.",
+      "toastTitle": "Message sent",
+      "toastBody": "Thanks — we received your message. We'll reply shortly.",
+      "nameLabel": "Full name",
+      "namePlaceholder": "Jane Doe",
+      "emailLabel": "Email",
+      "emailPlaceholder": "you@company.com",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Short summary of your goals",
+      "subscribe": "Subscribe to occasional tips",
+      "sending": "Sending…",
+      "sendMessage": "Send message"
+    },
+    "otherWays": {
+      "title": "Other ways to reach us",
+      "desc": "Pick a channel that suits you."
+    },
+    "methods": {
+      "emailTitle": "Email",
+      "emailDesc": "General inquiries and proposals",
+      "phoneTitle": "Phone",
+      "phoneDesc": "Mon–Fri, 9am–6pm (UTC)",
+      "supportTitle": "Support",
+      "supportDesc": "Technical and onboarding help"
+    },
+    "locations": {
+      "title": "Our locations",
+      "desc": "We're distributed — reach out to the office closest to you.",
+      "mapPlaceholder": "Map placeholder",
+      "emailLink": "Email",
+      "requestMeeting": "Request meeting"
+    },
+    "faq": {
+      "title": "Frequently asked",
+      "desc": "Answers to common questions about our services, engagements and process.",
+      "items": [
+        {
+          "q": "How long does an audit take?",
+          "a": "A lightweight audit typically takes 5–10 business days; deeper audits depend on scope."
+        },
+        {
+          "q": "Do you work with existing design systems?",
+          "a": "Yes — we integrate with your tokens and components, and provide migration guidance."
+        },
+        {
+          "q": "What are your engagement models?",
+          "a": "We offer fixed-scope audits, time-and-materials engagements, and bundled discovery + implementation packages."
+        },
+        {
+          "q": "How do you handle timezones for distributed teams?",
+          "a": "We coordinate overlapping hours and set clear async updates; our team spans several timezones."
+        }
+      ]
+    },
+    "services": {
+      "0": {
+        "title": "UI & UX audits",
+        "desc": "Conversion-focused design reviews"
+      },
+      "1": {
+        "title": "Performance tuning",
+        "desc": "LCP, TTFB and bundle optimisations"
+      },
+      "2": {
+        "title": "Component systems",
+        "desc": "Design tokens & reusable components"
+      }
+    },
+    "quotes": {
+      "0": {
+        "who": "NovaShop",
+        "text": "The UI Kit saved us weeks — highly recommended."
+      },
+      "1": {
+        "who": "Cartly",
+        "text": "Performance improvements reduced LCP by ~0.9s."
+      }
+    },
+    "cta": {
+      "title": "Ready to get started?",
+      "desc": "Book a short discovery call and we'll share a tailored plan.",
+      "email": "Email us",
+      "seeServices": "See services"
+    }
+  },
+  "conversionRateOpt": {
+    "meta": {
+      "title": "Conversion Rate Optimization — Enkonix",
+      "description": "Experiment-driven CRO: audits, A/B testing, landing page optimization and personalization to grow revenue."
+    },
+    "hero": {
+      "title": "Conversion Rate Optimization that grows revenue",
+      "desc": "Experiment-driven CRO: audits, prioritized tests and scalable rollouts to lift conversions and average order value.",
+      "ctaCaseStudies": "See case studies",
+      "ctaConsult": "Get a consult",
+      "badges": ["A/B Testing", "Analytics", "Personalization", "Microcopy"]
+    },
+    "featuresHeader": "What we do",
+    "featuresSubtitle": "Focused CRO services — diagnose, test, and scale the changes that move revenue.",
+    "features": [
+      {
+        "title": "Funnel Analysis",
+        "desc": "Pinpoint drop-offs with event-level analytics and session insights."
+      },
+      {
+        "title": "A/B & MVT",
+        "desc": "Experiment-driven changes validated by statistical significance."
+      },
+      {
+        "title": "Landing Page Optimization",
+        "desc": "Data-led copy, layout and microcopy tweaks to boost CTA lift."
+      },
+      {
+        "title": "Personalization",
+        "desc": "Targeted experiences that increase relevance and conversions."
+      }
+    ],
+    "processHeader": "Our process",
+    "processSubtitle": "A clear, iterative approach to discover friction, validate ideas and ship wins fast.",
+    "processSteps": [
+      {
+        "step": "Audit",
+        "copy": "Analyze analytics, recordings and user flows to find quick wins."
+      },
+      {
+        "step": "Hypothesize",
+        "copy": "Create prioritized experiment backlog with expected impact."
+      },
+      {
+        "step": "Experiment",
+        "copy": "Run A/B tests and multivariate experiments to validate ideas."
+      },
+      {
+        "step": "Scale",
+        "copy": "Roll out winners, document playbooks and automate personalization."
+      }
+    ],
+    "projectsHeader": "Selected work",
+    "projectsSubtitle": "Short snapshots of recent projects — outcomes first.",
+    "projects": [
+      {
+        "title": "Checkout Conversion Lift",
+        "tag": "E‑commerce",
+        "desc": "Increased checkout completion by 22% through streamlined flows and clearer CTAs."
+      },
+      {
+        "title": "Homepage Experimentation",
+        "tag": "Retail",
+        "desc": "Boosted homepage click-through by 15% with targeted hero content and personalized recommendations."
+      },
+      {
+        "title": "Pricing Page Tests",
+        "tag": "SaaS",
+        "desc": "Optimized pricing page layout and copy, resulting in a 12% increase in sign-ups."
+      }
+    ],
+    "projectDefaultDesc": "A short summary of the impact and metrics — concise and outcome focused.",
+    "testimonialsHeader": "What clients say",
+    "testimonialsSubtitle": "Short quotes from growth teams who've seen measurable conversion wins.",
+    "testimonials": [
+      {
+        "quote": "A/B testing with this team increased checkout conversion by 28% in three months.",
+        "who": "Dana Morales",
+        "role": "Head of Growth, Shoplane",
+        "avatar": "/avatar1.jpg",
+        "rating": 5
+      },
+      {
+        "quote": "Their hypotheses were surgical — we saw measurable revenue impact fast.",
+        "who": "Eren K.",
+        "role": "VP Product, FinEdge",
+        "avatar": "/avatar2.jpg",
+        "rating": 5
+      },
+      {
+        "quote": "They helped us prioritize the right experiments and save months of effort.",
+        "who": "Maya Singh",
+        "role": "Growth Lead, B2B SaaS",
+        "avatar": "/avatar3.jpg",
+        "rating": 5
+      }
+    ],
+    "teamHeader": "Meet the team",
+    "teamSubtitle": "Small, cross-functional growth teams focused on experiments, analytics and rapid iteration.",
+    "teamBlurb": "Experienced in product strategy, interaction design and building design systems that scale.",
+    "team": [
+      { "name": "Asha Patel", "role": "CRO Lead", "avatar": "/avatar1.jpg" },
+      {
+        "name": "Miguel Santos",
+        "role": "Experimentation Engineer",
+        "avatar": "/avatar2.jpg"
+      },
+      {
+        "name": "Lina Chen",
+        "role": "Conversion Copywriter",
+        "avatar": "/avatar3.jpg"
+      }
+    ],
+    "finalCta": {
+      "title": "Ready to increase conversions?",
+      "desc": "Share your funnel and goals — we’ll propose the highest-impact experiments and a roadmap to scale winners.",
+      "sendBrief": "Send brief",
+      "scheduleCall": "Schedule call"
+    }
+  },
+  "heroRedesign": {
+    "meta": {
+      "title": "Hero redesign case study — E-commerce Product Pages",
+      "description": "A case study on how a focused hero redesign improved add-to-cart and revenue metrics."
+    },
+    "label": "Case study",
+    "featured": {
+      "title": "Hero redesign that lifted conversions"
+    },
+    "intro": "A concise case study: how a focused hero redesign — clearer value prop, visual hierarchy and a simplified CTA — produced measurable lifts in add-to-cart and revenue.",
+    "sections": [
+      {
+        "title": "The problem",
+        "body": "The original hero had too many competing elements: multiple CTAs, unclear value proposition and heavy visual noise. Analytics showed a large drop-off on hero impressions and low click-through to product actions. We hypothesised a simpler hero focusing on one action would increase intent and reduce decision friction."
+      },
+      {
+        "title": "Research & approach",
+        "body": "We ran a quick mixed-method audit: session recordings, heatmaps and a short round of usability interviews. From that we built hypotheses and prioritized them into an A/B test with a clear success metric: increase add-to-cart events on the hero funnel."
+      },
+      {
+        "title": "What we changed",
+        "body": "- Single clear CTA that describes the immediate benefit\n- Stronger headline that communicates value within 3 seconds\n- Cleaner hero image with product in-context and a subtle trust bar\n- Reduced secondary links and simplified microcopy"
+      },
+      {
+        "title": "Results",
+        "body": "After a 4-week A/B test across 100k visitors the variant with the redesigned hero delivered:\n- +32% Add-to-cart rate\n- +18% Click-through to product details\n- +12% Revenue per visitor\nThe variant held statistically significant improvement and became the new control."
+      }
+    ],
+    "quote": "The new hero cut decision time in half and the measurable uplift exceeded our expectations — the conversion impact was immediate.",
+    "keyTakeaways": {
+      "title": "Key takeaways",
+      "items": [
+        "Clarity beats cleverness — lead with the value.",
+        "One primary CTA reduces decision friction.",
+        "Test with real traffic and measure revenue impact."
+      ]
+    },
+    "impact": {
+      "title": "Impact",
+      "labels": ["Add-to-cart", "Revenue / visitor", "Experiment length"]
+    },
+    "cta": {
+      "question": "Want similar results?",
+      "button": "Book a quick consult"
+    }
+  },
+  "variantUI": {
+    "meta": {
+      "title": "Variant-first UI patterns — Reduce returns",
+      "description": "Case study: how variant-first product pages and clearer expectations reduced returns, support load and improved repurchase intent."
+    },
+    "label": "Case study",
+    "featured": {
+      "title": "Variant-first UI patterns for fewer returns",
+      "date": "2025-11-12",
+      "author": "Samir Rao",
+      "reading": "7 min read",
+      "intro": "A practical case study: how designing variant-first product pages and clearer expectations reduced returns and support friction while increasing repurchase intent."
+    },
+    "sections": [
+      {
+        "title": "The problem",
+        "body": "High return rates were eroding margin and creating friction for operations. Customers often reported \"item not as expected\": unclear product variants, misleading images and missing size/fit guidance. We believed better variant-first UI that set clearer expectations would reduce returns and support load."
+      },
+      {
+        "title": "Research & approach",
+        "body": "We combined quantitative signals (returns by SKU, support tickets, heatmaps) with qualitative research (post-purchase interviews and recorded sessions). From this we defined three experiment hypotheses focused on variant clarity, imagery and microcopy around sizing and materials."
+      },
+      {
+        "title": "What we changed",
+        "body": "- Variant-first layout that surfaces selected options and visual swatches near the CTA\n- Consistent, real-product imagery tied to each variant (no generic hero shots)\n- Size guides, fit notes and short social proof snippets adjacent to the action\n- Microcopy clarifying materials and return windows"
+      },
+      {
+        "title": "Results",
+        "body": "A 6-week experiment across targeted SKUs produced:\n- -25% Returns rate for tested SKUs\n- -18% Support contacts about fit/expectations\n- +8% Reorder rate (repeat purchase intent)\nThe variant-first pattern showed durable improvement and was rolled into the product template."
+      }
+    ],
+    "quote": "Moving to a variant-first layout clarified expectations for customers — returns dropped substantially and support contacts decreased within weeks.",
+    "keyTakeaways": {
+      "title": "Key takeaways",
+      "items": [
+        "Show the selected variant clearly and match images to it.",
+        "Surface size, fit and material notes close to the action.",
+        "Prioritize tests that reduce returns and support volume."
+      ]
+    },
+    "impact": {
+      "title": "Impact"
+    },
+    "metrics": [
+      { "value": "-25%", "label": "Returns rate" },
+      { "value": "-18%", "label": "Support contacts" },
+      { "value": "+8%", "label": "Reorder rate" }
+    ],
+    "cta": {
+      "question": "Want to reduce returns?",
+      "button": "Book a returns audit"
+    }
+  },
+  "performanceTuning": {
+    "meta": {
+      "title": "Performance tuning for product pages — Case study",
+      "description": "How focused performance work on product pages — image delivery, critical CSS and JS-splitting — improved Core Web Vitals and conversions."
+    },
+    "label": "Case study",
+    "featured": {
+      "title": "Performance tuning for product pages",
+      "date": "2025-10-20",
+      "author": "Aisha Khan",
+      "reading": "7 min read",
+      "intro": "A practical case study: focused performance tuning on product pages — image delivery, critical rendering and JS cost — that improved Core Web Vitals and conversion metrics."
+    },
+    "sections": [
+      {
+        "title": "The problem",
+        "body": "Product pages were slow to load and interactive, especially on mobile. Large hero images, render-blocking CSS and oversized JavaScript bundles increased LCP and INP, causing higher abandonment during the add-to-cart flow."
+      },
+      {
+        "title": "Research & approach",
+        "body": "We used lab audits (Lighthouse), Real User Monitoring, and session recordings to prioritize fixes. We focused on high-traffic SKUs and prioritized changes by expected user-visible impact and implementation effort."
+      },
+      {
+        "title": "What we changed",
+        "body": "- Optimized images with responsive sizes, AVIF fallbacks and efficient delivery\n- Extracted critical CSS and inlined above-the-fold styles\n- Deferred non-essential JS, code-split product widgets and lazy-load reviews\n- Tuned CDN cache policies and accelerated asset TTLs\n- Added lightweight client-side placeholders to reduce layout shift"
+      },
+      {
+        "title": "Results",
+        "body": "After a 5-week performance sprint across prioritized product pages we observed:\n- LCP reduced by 48% on average\n- INP/interaction latency improved by ~60%\n- Conversion uplift: +9% add-to-cart from product pages\n- Bounce rate on product pages dropped by 12%\nThe improvements were rolled into the platform and added to the release checklist."
+      }
+    ],
+    "quote": "Targeted performance tuning removed the friction in the add-to-cart flow — pages felt faster and conversion improved within days of the rollout.",
+    "keyTakeaways": {
+      "title": "Key takeaways",
+      "items": [
+        "Measure real-user metrics and prioritize by user impact.",
+        "Optimize critical rendering path (images, CSS, first-party JS).",
+        "Ship small, testable changes and monitor RUM post-deploy."
+      ]
+    },
+    "impact": { "title": "Impact" },
+    "metrics": [
+      { "value": "-48%", "label": "LCP (median)" },
+      { "value": "-60%", "label": "INP / interaction latency" },
+      { "value": "+9%", "label": "Conversion (add-to-cart)" }
+    ],
+    "cta": {
+      "question": "Want to speed up product pages?",
+      "button": "Book a performance sprint"
+    }
+  },
+  "performance": {
+    "meta": {
+      "title": "Performance Optimization — Enkonix",
+      "description": "Improve page speed, Core Web Vitals and delivery pipelines—performance sprints, image & font optimization, caching and monitoring."
+    },
+    "hero": {
+      "title": "Performance optimization that speeds growth",
+      "desc": "Practical performance sprints: reduce load times, improve Core Web Vitals and keep pages fast at scale.",
+      "ctaCaseStudies": "See case studies",
+      "ctaConsult": "Get a consult",
+      "badges": ["LCP", "TTFB", "CLS", "Lighthouse"]
+    },
+    "featuresHeader": "What we do",
+    "featuresSubtitle": "Fast, technical and product-focused performance work: audits, targeted fixes and automated monitoring.",
+    "features": [
+      {
+        "title": "Core Web Vitals",
+        "desc": "Improve LCP, INP and CLS to deliver faster, more reliable pages."
+      },
+      {
+        "title": "Resource Optimization",
+        "desc": "Optimize images, fonts and critical CSS to dramatically reduce payloads."
+      },
+      {
+        "title": "Caching & CDN",
+        "desc": "Smart cache policies and CDN strategies to serve assets closer to users."
+      },
+      {
+        "title": "JS & Bundles",
+        "desc": "Code-splitting, tree-shaking and lazy-loading to minimize runtime cost."
+      }
+    ],
+    "processHeader": "Our process",
+    "processSubtitle": "A practical audit → fix → monitor workflow that reduces load times and improves user experience.",
+    "processSteps": [
+      {
+        "step": "Measure",
+        "copy": "Run lab and field audits (Lighthouse, Real User Metrics) to baseline performance."
+      },
+      {
+        "step": "Prioritize",
+        "copy": "Identify high-impact fixes by cost, risk and expected metric improvement."
+      },
+      {
+        "step": "Implement",
+        "copy": "Ship focused changes: image delivery, critical CSS, caching and bundle splits."
+      },
+      {
+        "step": "Monitor",
+        "copy": "Automate monitoring and alerts to prevent regressions and measure long-term gains."
+      }
+    ],
+    "projectsHeader": "Selected work",
+    "projectsSubtitle": "Short snapshots of recent projects — outcomes first.",
+    "projects": [
+      {
+        "title": "Core Web Vitals Sprint",
+        "tag": "E‑commerce",
+        "desc": "Reduced LCP by 48% and INP by 60% through targeted optimizations on product pages."
+      },
+      {
+        "title": "Image & Font Optimization",
+        "tag": "Publishing",
+        "desc": "Improved load times by 35% with responsive images, AVIF formats and font subsetting."
+      },
+      {
+        "title": "Bundle Reduction for App",
+        "tag": "SaaS",
+        "desc": "Cut JS bundle size by 40% using code-splitting, tree-shaking and lazy-loading techniques."
+      }
+    ],
+    "projectDefaultDesc": "A short summary of the impact and metrics — concise and outcome focused.",
+    "testimonialsHeader": "What clients say",
+    "testimonialsSubtitle": "Short quotes from product and engineering teams who saw faster pages and better retention.",
+    "testimonials": [
+      {
+        "quote": "Cut our LCP in half and organic traffic rose within weeks — great impact on revenue.",
+        "who": "Luca B.",
+        "role": "Head of Engineering, RetailCo",
+        "avatar": "/avatar1.jpg",
+        "rating": 5
+      },
+      {
+        "quote": "Their performance sprint removed critical render-blocking assets and improved engagement significantly.",
+        "who": "Nadia R.",
+        "role": "Product Manager, NewsDaily",
+        "avatar": "/avatar2.jpg",
+        "rating": 5
+      },
+      {
+        "quote": "Reliable monitoring and alerts helped us prevent regressions after releases.",
+        "who": "Tom W.",
+        "role": "CTO, SaaSWorks",
+        "avatar": "/avatar3.jpg",
+        "rating": 5
+      }
+    ],
+    "teamHeader": "Meet the team",
+    "teamSubtitle": "Small, cross-functional performance teams specializing in frontend efficiency, infra and monitoring.",
+    "teamBlurb": "Experienced in web performance, Core Web Vitals and scalable delivery pipelines.",
+    "team": [
+      {
+        "name": "Priya Nair",
+        "role": "Performance Engineer",
+        "avatar": "/avatar1.jpg"
+      },
+      {
+        "name": "Omar Haddad",
+        "role": "Frontend Engineer",
+        "avatar": "/avatar2.jpg"
+      },
+      {
+        "name": "Sofia Ruiz",
+        "role": "Infrastructure & CDN Lead",
+        "avatar": "/avatar3.jpg"
+      }
+    ],
+    "finalCta": {
+      "title": "Ready to speed up your product?",
+      "desc": "Share your site and performance goals — we’ll recommend a quick sprint to improve key metrics and prevent regressions.",
+      "sendBrief": "Send brief",
+      "scheduleCall": "Schedule call"
+    }
+  },
+  "productDesign": {
+    "meta": {
+      "title": "Product design services — Enkonix",
+      "description": "End-to-end product design services including research, interaction design, and design systems."
+    },
+    "hero": {
+      "badge": "Product design",
+      "title": "Product Design that converts — crafted end-to-end",
+      "desc": "We help teams ship thoughtful, usable products faster using research-led design, rapid prototyping and design systems.",
+      "cta": {
+        "seeCaseStudies": "See case studies",
+        "getConsult": "Get a consult"
+      },
+      "tags": ["Research", "Prototyping", "Systems", "UX Audit"]
+    },
+    "featuresHeader": "What we do",
+    "featuresSubtitle": "Focused services that cover product design end-to-end.",
+    "features": [
+      {
+        "title": "User Research",
+        "desc": "Qualitative & quantitative research to find what users truly need."
+      },
+      {
+        "title": "Interaction Design",
+        "desc": "Rapid prototyping and interaction flows that delight."
+      },
+      {
+        "title": "Visual Design",
+        "desc": "High-fidelity visual systems and component libraries."
+      },
+      {
+        "title": "Design Systems",
+        "desc": "Reusable tokens, components and accessible patterns."
+      }
+    ],
+    "processHeader": "Our process",
+    "processSubtitle": "A clear, iterative approach that brings stakeholders and users into the same loop.",
+    "processSteps": [
+      {
+        "step": "Discover",
+        "copy": "Kick-off, stakeholder interviews and research plan."
+      },
+      {
+        "step": "Define",
+        "copy": "Synthesize insights and define measurable goals."
+      },
+      {
+        "step": "Design",
+        "copy": "Wireframes, prototypes, and iterative testing."
+      },
+      { "step": "Deliver", "copy": "Handoff, QA, and design system rollout." }
+    ],
+    "projectsHeader": "Selected work",
+    "projectsSubtitle": "Short snapshots of recent projects — outcomes first.",
+    "projectDefaultDesc": "A short summary of the impact and metrics — concise and outcome focused.",
+    "projects": [
+      {
+        "title": "Checkout Redesign",
+        "tag": "E‑commerce"
+      },
+      {
+        "title": "Mobile App Flow",
+        "tag": "Fintech"
+      },
+      {
+        "title": "Admin Dashboard",
+        "tag": "SaaS"
+      }
+    ],
+    "testimonialsHeader": "What clients say",
+    "testimonialsSubtitle": "Short quotes from product teams we've helped ship faster.",
+    "testimonials": [
+      {
+        "quote": "They helped us cut checkout friction by 40% in 6 weeks.",
+        "who": "Serhiy Hipskyy",
+        "role": "CEO, Universal"
+      },
+      {
+        "quote": "Delivered a design system that saved our team months of work.",
+        "who": "Maya Singh",
+        "role": "CTO, FinSystems"
+      },
+      {
+        "quote": "Prototypes that validated our mobile flows instantly.",
+        "who": "Rohit Patel",
+        "role": "PM, StartupX"
+      }
+    ],
+    "teamHeader": "Meet the team",
+    "teamSubtitle": "Small, cross-functional teams that ship product designs and systems.",
+    "teamBlurb": "Experienced in product strategy, interaction design and building design systems that scale.",
+    "team": [
+      {
+        "name": "Asha Patel",
+        "role": "Lead Product Designer"
+      },
+      {
+        "name": "Miguel Santos",
+        "role": "Interaction Designer"
+      },
+      {
+        "name": "Lina Chen",
+        "role": "Visual Designer"
+      }
+    ],
+    "finalCta": {
+      "title": "Ready to design something great?",
+      "desc": "Tell us about your product challenge and we’ll share a tailored plan and timeline.",
+      "sendBrief": "Send brief",
+      "scheduleCall": "Schedule call"
+    }
+  },
+  "uxAudit": {
+    "meta": {
+      "title": "UX/UI Audit Services - Enkonix",
+      "description": "Comprehensive UX & UI audits: expert reviews, accessibility checks and prioritized remediation roadmaps to improve usability and conversions."
+    },
+    "hero": {
+      "badge": "UX Audit",
+      "title": "UX & UI Audits that expose friction and unlock growth",
+      "desc": "We combine analytics, expert review and lightweight user checks to uncover usability, accessibility and conversion issues — then prioritise fixes your team can ship.",
+      "cta": {
+        "seeSamples": "See audit samples",
+        "requestAudit": "Request audit"
+      },
+      "tags": ["Heuristics", "Accessibility", "Funnel", "Analytics"]
+    },
+    "featuresHeader": "Audit areas",
+    "featuresSubtitle": "The checks we run and the outcomes you can expect from an audit.",
+    "features": [
+      {
+        "title": "Heuristic Evaluation",
+        "desc": "A task-based expert review against established usability heuristics to surface friction and unclear flows."
+      },
+      {
+        "title": "Accessibility Audit",
+        "desc": "Automated checks and manual validation for WCAG issues, keyboard support and assistive tech compatibility."
+      },
+      {
+        "title": "Conversion Funnel Review",
+        "desc": "Analyze drop-off points, CTA clarity and form friction to identify quick-win revenue improvements."
+      },
+      {
+        "title": "Interaction & Microcopy",
+        "desc": "Inspect interaction patterns, affordances and messaging that influence user decisions and trust."
+      }
+    ],
+    "processHeader": "Audit process",
+    "processSubtitle": "A pragmatic, evidence-based workflow that surfaces problems, validates impact and delivers a prioritized remediation plan.",
+    "processSteps": [
+      {
+        "step": "Scope & Data",
+        "copy": "Gather analytics, product metrics and stakeholder goals to define audit boundaries and success criteria."
+      },
+      {
+        "step": "Expert Review",
+        "copy": "Heuristic and accessibility review by senior UX auditors with prioritized findings."
+      },
+      {
+        "step": "User Checks",
+        "copy": "Lightweight usability tests or remote validation to confirm the most critical issues."
+      },
+      {
+        "step": "Report & Roadmap",
+        "copy": "Actionable report with prioritized fixes, impact estimates and a pragmatic remediation plan."
+      }
+    ],
+    "projectsHeader": "Audit highlights",
+    "projectsSubtitle": "Example audits and the measurable improvements that followed.",
+    "projectDefaultDesc": "A short summary of the impact and metrics — concise and outcome focused.",
+    "projects": [
+      {
+        "title": "Checkout Accessibility Fixes",
+        "tag": "E‑commerce Audit"
+      },
+      {
+        "title": "Onboarding Funnel Review",
+        "tag": "Mobile / Fintech"
+      },
+      {
+        "title": "Admin UX Healthcheck",
+        "tag": "SaaS Audit"
+      }
+    ],
+    "testimonialsHeader": "Client feedback",
+    "testimonialsSubtitle": "Feedback from product and engineering leaders who commissioned audits.",
+    "testimonials": [
+      {
+        "quote": "The audit quickly exposed critical accessibility issues and gave our team a clear plan to fix them — impact was immediate.",
+        "who": "Serhiy Hipskyy",
+        "role": "CEO, Universal"
+      },
+      {
+        "quote": "Actionable findings and prioritised recommendations — we shipped the top three fixes in two sprints and saw conversion improvements.",
+        "who": "Maya Singh",
+        "role": "Head of Product, FinSystems"
+      },
+      {
+        "quote": "Clear evidence and lightweight testing saved us weeks of guesswork — the roadmap was practical and measurable.",
+        "who": "Rohit Patel",
+        "role": "Product Lead, StartupX"
+      }
+    ],
+    "teamHeader": "Meet the audit team",
+    "teamSubtitle": "Senior auditors, accessibility specialists and conversion analysts who deliver practical recommendations.",
+    "teamBlurb": "Experienced in product strategy, interaction design and building design systems that scale.",
+    "team": [
+      {
+        "name": "Asha Patel",
+        "role": "Principal UX Auditor"
+      },
+      {
+        "name": "Miguel Santos",
+        "role": "Accessibility Specialist"
+      },
+      {
+        "name": "Lina Chen",
+        "role": "Conversion Analyst"
+      }
+    ],
+    "finalCta": {
+      "title": "Ready for an audit?",
+      "desc": "Tell us what to assess and we’ll return a scoped plan, timeline and estimated impact.",
+      "requestBrief": "Request audit brief",
+      "scheduleCall": "Schedule audit call"
+    }
+  },
+  "accessibility": {
+    "meta": {
+      "title": "Accessibility Services — Enkonix",
+      "description": "Make your product usable by everyone: WCAG audits, remediation, assistive tech testing and accessibility monitoring."
+    },
+    "hero": {
+      "title": "Accessibility-first experiences that include everyone",
+      "desc": "We audit, fix and validate accessibility issues so your product works for all users and complies with standards.",
+      "ctaCaseStudies": "See case studies",
+      "ctaConsult": "Get a consult",
+      "badges": ["WCAG", "Screen Readers", "Keyboard", "ARIA"]
+    },
+    "featuresHeader": "What we do",
+    "featuresSubtitle": "Practical accessibility work: audits, prioritized remediation and assistive-tech validation.",
+    "features": [
+      {
+        "title": "WCAG Audit",
+        "desc": "Full accessibility audit against WCAG 2.1 standards to find barriers for users."
+      },
+      {
+        "title": "Keyboard & Focus",
+        "desc": "Ensure predictable keyboard navigation and visible focus states across UI."
+      },
+      {
+        "title": "Screen Reader Support",
+        "desc": "Semantic markup, ARIA patterns and testing with assistive tech to improve UX for screen reader users."
+      },
+      {
+        "title": "Color & Contrast",
+        "desc": "Accessible color palettes and contrast ratios for readability and visual clarity."
+      }
+    ],
+    "processHeader": "Our process",
+    "processSubtitle": "A pragmatic assess → remediate → validate workflow that removes barriers and improves inclusion.",
+    "processSteps": [
+      {
+        "step": "Assess",
+        "copy": "Run automated and manual checks, plus real-user assistive tech testing to identify issues."
+      },
+      {
+        "step": "Remediate",
+        "copy": "Fix semantic HTML, ARIA roles, keyboard flow and color contrast with prioritized tickets."
+      },
+      {
+        "step": "Validate",
+        "copy": "Perform screen reader walkthroughs, keyboard-only passes and regression tests."
+      },
+      {
+        "step": "Maintain",
+        "copy": "Integrate accessibility into CI, design systems and developer reviews to prevent regressions."
+      }
+    ],
+    "projectsHeader": "Selected work",
+    "projectsSubtitle": "Short snapshots of recent projects — outcomes first.",
+    "projects": [
+      {
+        "title": "WCAG Remediation",
+        "tag": "E‑commerce",
+        "desc": "Achieved WCAG AA compliance across the storefront, enabling independent purchases for users with disabilities."
+      },
+      {
+        "title": "Accessible Checkout",
+        "tag": "Retail",
+        "desc": "Improved keyboard navigation and screen reader support in the checkout flow, boosting completion rates."
+      },
+      {
+        "title": "Mobile-a11y Improvements",
+        "tag": "Mobile",
+        "desc": "Enhanced color contrast and touch target sizes in the mobile app, improving usability for all users."
+      }
+    ],
+    "projectDefaultDesc": "A short summary of the impact and metrics — concise and outcome focused.",
+    "testimonialsHeader": "What clients say",
+    "testimonialsSubtitle": "Short quotes from teams who improved accessibility, compliance and customer satisfaction.",
+    "testimonials": [
+      {
+        "quote": "They helped us reach WCAG AA across our storefront — customers with disabilities can now complete purchases independently.",
+        "who": "Maya R.",
+        "role": "Head of Design, MarketPlace"
+      },
+      {
+        "quote": "Their keyboard and screen reader fixes made our admin app usable without a mouse — huge productivity gains.",
+        "who": "Owen P.",
+        "role": "Operations Lead, FinTechCo"
+      },
+      {
+        "quote": "Clear remediation tickets and CI checks prevented regressions — a practical accessibility program.",
+        "who": "Sara L.",
+        "role": "VP Engineering, NewsCorp"
+      }
+    ],
+    "teamHeader": "Meet the team",
+    "teamSubtitle": "Small, cross-functional accessibility teams pairing engineers, designers and QA.",
+    "teamBlurb": "Experienced in WCAG standards, assistive tech and building inclusive products.",
+    "team": [
+      {
+        "name": "Amina Shah",
+        "role": "Accessibility Engineer"
+      },
+      {
+        "name": "Daniel Cho",
+        "role": "UX Researcher (a11y)"
+      },
+      {
+        "name": "Rita Gomez",
+        "role": "QA & Assistive Tech Tester"
+      }
+    ],
+    "finalCta": {
+      "title": "Ready to make your product accessible?",
+      "desc": "Share a URL or a user flow — we’ll propose a remediation plan and validation checklist.",
+      "sendBrief": "Send brief",
+      "scheduleCall": "Schedule call"
+    }
+  },
+  "integrations": {
+    "meta": {
+      "title": "Integrations & Connectors — Enkonix",
+      "description": "Connect your stack: APIs, webhooks, analytics and data pipelines engineered for reliability and observability."
+    },
+    "hero": {
+      "title": "Integrations that make your product act as one",
+      "desc": "We build secure, observable integrations — from event tracking to payment systems — so your teams can rely on a single source of truth.",
+      "ctaCaseStudies": "See case studies",
+      "ctaConsult": "Get a consult",
+      "badges": ["API", "Webhooks", "ETL", "SaaS"]
+    },
+    "featuresHeader": "What we do",
+    "featuresSubtitle": "Reliable integration projects: planning, secure implementation and long-term observability.",
+    "features": [
+      {
+        "title": "API & Webhooks",
+        "desc": "Reliable, secure endpoints and webhook workflows to keep systems in sync."
+      },
+      {
+        "title": "Analytics & Events",
+        "desc": "Robust event tracking and schema design for accurate analytics and attribution."
+      },
+      {
+        "title": "Payment & Checkout",
+        "desc": "Seamless integrations with gateways and fraud providers for safer checkouts."
+      },
+      {
+        "title": "Data Pipelines",
+        "desc": "ETL, streaming and warehouse connectors to centralize product and user data."
+      }
+    ],
+    "processHeader": "Our process",
+    "processSubtitle": "A practical plan → connect → transform → monitor workflow to keep critical data flowing.",
+    "processSteps": [
+      {
+        "step": "Plan",
+        "copy": "Define data models, auth, rate limits and rollback plans before connecting systems."
+      },
+      {
+        "step": "Connect",
+        "copy": "Implement secure connectors, retries and idempotency for robust integrations."
+      },
+      {
+        "step": "Map & Transform",
+        "copy": "Align schemas, enrich events and transform payloads for downstream consumers."
+      },
+      {
+        "step": "Monitor",
+        "copy": "Setup alerts, observability and replay tools to detect and resolve sync issues quickly."
+      }
+    ],
+    "projectsHeader": "Selected work",
+    "projectsSubtitle": "Short snapshots of recent projects — outcomes first.",
+    "projects": [
+      {
+        "title": "Analytics Migration",
+        "tag": "Retail",
+        "desc": "Migrated event tracking to a new analytics platform with zero data loss and improved schema consistency."
+      },
+      {
+        "title": "Payment Gateway Consolidation",
+        "tag": "E‑commerce",
+        "desc": "Unified multiple payment gateways into a single integration, reducing errors by 30% and simplifying reconciliation."
+      },
+      {
+        "title": "CRM Sync & Enrichment",
+        "tag": "SaaS",
+        "desc": "Built a reliable data pipeline to sync product usage events to the CRM, improving sales outreach and retention."
+      }
+    ],
+    "projectDefaultDesc": "A short summary of the impact and metrics — concise and outcome focused.",
+    "testimonialsHeader": "What clients say",
+    "testimonialsSubtitle": "Short quotes from engineering and data teams who gained reliable pipelines and fewer incidents.",
+    "testimonials": [
+      {
+        "quote": "Their integration work unified our analytics and CRM data — now we act on reliable signals.",
+        "who": "Raj P.",
+        "role": "Head of Data, ShopCo"
+      },
+      {
+        "quote": "Payments consolidation reduced checkout errors by 35% and simplified reconciliation.",
+        "who": "Claire M.",
+        "role": "Finance Lead, RetailX"
+      },
+      {
+        "quote": "Robust monitoring alerted us to a sync issue before customers were affected — saved hours of firefighting.",
+        "who": "Noah T.",
+        "role": "Platform Engineer, SaaSWorks"
+      }
+    ],
+    "teamHeader": "Meet the team",
+    "teamSubtitle": "Small, cross-functional integrations teams pairing architects, backend engineers and solutions leads.",
+    "teamBlurb": "Experienced in API design, data pipelines and building reliable, observable integrations.",
+    "team": [
+      {
+        "name": "Hannah Li",
+        "role": "Integrations Architect"
+      },
+      {
+        "name": "Jorge Silva",
+        "role": "Backend Engineer"
+      },
+      {
+        "name": "Emily Park",
+        "role": "Solutions Engineer"
+      }
+    ],
+    "finalCta": {
+      "title": "Ready to connect your stack?",
+      "desc": "Tell us which systems matter — we’ll propose a secure integration plan, mapping and monitoring approach.",
+      "sendBrief": "Send brief",
+      "scheduleCall": "Schedule call"
+    }
+  },
+  "admin": {
+    "heading": "Admin Overview",
+    "stats": {
+      "totalUsers": "Total users",
+      "loggedUsers": "Logged users",
+      "activeUsers": "Active users (30m)"
+    },
+    "charts": {
+      "dailyLogins": "Daily Logins (Last 14 days)",
+      "userStatus": "User Status Breakdown"
+    },
+    "pie": {
+      "logged": "Logged in users",
+      "notLogged": "Not logged"
+    },
+    "table": {
+      "title": "All System Users",
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "registered": "Registered",
+      "lastLogin": "Last Login",
+      "lastLogout": "Last Logout"
+    }
+  }
+}
